@@ -1,0 +1,7 @@
+# Reindeer Napping Sleigh
+
+An entry for the make.fun contest "One Image: Santa's Reindeer Caught Napping on the Job", slug u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df. The program draws a wordless Christmas Eve scene from scratch with a small TypeScript rasterizer: a huge reindeer lies flat in deep snow, tongue out, snot bubble and drool in place, harness half on with a dangling strap and two crooked bells, while a tilted loaded sleigh with one runner sunk in snow waits behind it under a big moon and a warm lantern. Everything is built from filled ellipses, polygons, rounded rectangles, thick lines and two tone scanline shading, then encoded as a 1024 by 1024 PNG using only the Node standard library.
+
+[![make.fun contest](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
+[![contest rank](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/gagbe88/reindeer-napping-sleigh/rank.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
+[![contest reward](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/gagbe88/reindeer-napping-sleigh/reward.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
